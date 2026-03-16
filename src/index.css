@@ -1,0 +1,4 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Noto+Sans+JP:wght@300;400;500;600;700&display=swap');
+body { margin: 0; }
+#root { width: 100%; max-width: 100%; margin: 0; text-align: left; }
